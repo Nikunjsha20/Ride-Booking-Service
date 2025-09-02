@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rider System Test</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        .test-section { margin: 20px 0; padding: 20px; border: 1px solid #ddd; border-radius: 5px; }
+        .success { background-color: #d4edda; border-color: #c3e6cb; }
+        .error { background-color: #f8d7da; border-color: #f5c6cb; }
+        .info { background-color: #d1ecf1; border-color: #bee5eb; }
+        .btn { padding: 10px 20px; margin: 5px; text-decoration: none; border-radius: 5px; display: inline-block; }
+        .btn-primary { background-color: #007bff; color: white; }
+        .btn-success { background-color: #28a745; color: white; }
+        .btn-warning { background-color: #ffc107; color: black; }
+    </style>
+</head>
+<body>
+    <h1>🚗 Rider System Test Page</h1>
+    
+    <div class="test-section info">
+        <h2>📋 Current Status</h2>
+        <p>This page helps you test the rider system implementation.</p>
+        <p><strong>Note:</strong> Make sure you've updated your database schema first!</p>
+    </div>
+
+    <div class="test-section">
+        <h2>🔧 Database Setup</h2>
+        <p>Before testing, you need to fix the database schema:</p>
+        <ol>
+            <li>Run the <code>database_migration.sql</code> script in your MySQL database</li>
+            <li>Or manually add the <code>rider_id</code> column to your <code>rides</code> table</li>
+            <li>Create the <code>riders</code> table</li>
+        </ol>
+        <p><strong>Error to fix:</strong> <code>Unknown column 'rider_id' in 'field list'</code></p>
+    </div>
+
+    <div class="test-section">
+        <h2>🧪 Test the System</h2>
+        <p>Once the database is fixed, test these features:</p>
+        
+        <h3>1. Rider Login</h3>
+        <a href="login.jsp" class="btn btn-primary">Go to Login Page</a>
+        <p>Test rider login with:</p>
+        <ul>
+            <li><strong>Email:</strong> mike@rider.com</li>
+            <li><strong>Password:</strong> password123</li>
+        </ul>
+        
+        <h3>2. Rider Registration</h3>
+        <a href="rider/register.jsp" class="btn btn-success">Go to Rider Registration</a>
+        
+        <h3>3. Rider Dashboard</h3>
+        <a href="rider/dashboard.jsp" class="btn btn-warning">Go to Rider Dashboard</a>
+        <p><em>Note: You need to be logged in as a rider to access this</em></p>
+    </div>
+
+    <div class="test-section">
+        <h2>📱 Available Rider Features</h2>
+        <ul>
+            <li>✅ Rider login and registration</li>
+            <li>✅ Rider dashboard with statistics</li>
+            <li>✅ View available rides</li>
+            <li>✅ Accept/reject ride requests</li>
+            <li>✅ Manage ride lifecycle (start, complete, cancel)</li>
+            <li>✅ Rider profile management</li>
+            <li>✅ Availability toggle</li>
+        </ul>
+    </div>
+
+    <div class="test-section">
+        <h2>🚀 Complete Ride Flow</h2>
+        <ol>
+            <li><strong>User books a ride</strong> → Ride status: PENDING</li>
+            <li><strong>Rider accepts ride</strong> → Ride status: CONFIRMED</li>
+            <li><strong>Rider starts ride</strong> → Ride status: IN_PROGRESS</li>
+            <li><strong>Rider completes ride</strong> → Ride status: COMPLETED</li>
+            <li><strong>User gives review</strong> → Rating and feedback</li>
+        </ol>
+    </div>
+
+    <div class="test-section">
+        <h2>🔍 Troubleshooting</h2>
+        <p><strong>Common Issues:</strong></p>
+        <ul>
+            <li><strong>Database errors:</strong> Run the migration script</li>
+            <li><strong>404 errors:</strong> Check that all JSP files are in the correct directories</li>
+            <li><strong>Login failures:</strong> Verify the riders table has sample data</li>
+            <li><strong>Compilation errors:</strong> Make sure all Java files are compiled</li>
+        </ul>
+    </div>
+
+    <div class="test-section success">
+        <h2>🎉 Success Checklist</h2>
+        <p>Your rider system is working when you can:</p>
+        <ul>
+            <li>✅ Login as a rider</li>
+            <li>✅ Access the rider dashboard</li>
+            <li>✅ See available rides</li>
+            <li>✅ Accept and manage rides</li>
+            <li>✅ Update rider profile</li>
+        </ul>
+    </div>
+
+    <script>
+        // Add some interactivity
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('Rider System Test Page Loaded');
+            console.log('Make sure to update your database schema first!');
+        });
+    </script>
+</body>
+</html>
